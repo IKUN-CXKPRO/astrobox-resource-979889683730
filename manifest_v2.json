@@ -24,7 +24,7 @@
         "bindABAccount": true
       },
       {
-        "name": "AnemoVenti5054",
+        "name": "梁逸",
         "bindABAccount": true
       }
     ]
@@ -38,15 +38,15 @@
   ],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/resource.bin"
     },
     "xmb9p": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/resource.bin"
     },
     "xmb10p": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/resource.bin"
     }
   },

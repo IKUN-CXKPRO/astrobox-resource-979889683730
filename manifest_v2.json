@@ -50,5 +50,14 @@
       "file_name": "downloads/resource.bin"
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "require": [
+        {
+          "type": "resource",
+          "id": "com.shell.liangyi"
+        }
+      ]
+    }
+  }
 }

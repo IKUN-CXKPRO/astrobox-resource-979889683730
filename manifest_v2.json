@@ -9,7 +9,7 @@
       "media/Shell++_framed_3.png"
     ],
     "icon": "media/logo.png",
-    "cover": "media/1109537bb54ecabe5418c3f04ac7c510.png",
+    "cover": "media/Shell++封面.png",
     "author": [
       {
         "name": "AzumaChiaki",
@@ -33,20 +33,20 @@
     {
       "title": "shell++官网",
       "url": "https://shellpp.cxkpro.top",
-      "icon": ""
+      "icon": "Link"
     }
   ],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.2-2",
+      "version": "1.0.3",
       "file_name": "downloads/resource.bin"
     },
     "xmb9p": {
-      "version": "1.0.2-2",
+      "version": "1.0.3",
       "file_name": "downloads/resource.bin"
     },
     "xmb10p": {
-      "version": "1.0.2-2",
+      "version": "1.0.3",
       "file_name": "downloads/resource.bin"
     }
   },

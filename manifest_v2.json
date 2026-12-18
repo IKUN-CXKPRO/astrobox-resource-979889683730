@@ -33,31 +33,31 @@
     {
       "title": "shell++官网",
       "url": "https://shellpp.cxkpro.top",
-      "icon": "Link"
+      "icon": "link"
     }
   ],
   "downloads": {
     "xmrw6": {
       "version": "1.1.0",
-      "file_name": "downloads/resource.bin"
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65792
     },
     "xmb9p": {
       "version": "1.1.0",
-      "file_name": "downloads/resource.bin"
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65792
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/resource.bin"
-    }
-  },
-  "ext": {
-    "bundledResources": {
-      "require": [
+      "version": "1.1.2",
+      "file_name": "downloads/resource-xmb10p.bin",
+      "versionCode": 65794,
+      "updatelogs": [
         {
-          "type": "resource",
-          "id": "com.shell.liangyi"
+          "version": "1.1.2",
+          "content": "适配小米手环10Pro 4.103.053"
         }
       ]
     }
-  }
+  },
+  "ext": {}
 }
